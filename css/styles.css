@@ -1404,9 +1404,30 @@ button {
   font-size: 0.93rem;
 }
 
+.cert-link {
+  display: inline-block;
+  color: var(--ink);
+  transition: color 0.15s ease;
+}
+
+.cert-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .cert-issuer {
   font-size: 0.8rem;
   color: var(--ink-secondary);
+}
+
+.cert-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.45rem;
+  flex-shrink: 0;
 }
 
 .cert-tag {
@@ -1418,6 +1439,35 @@ button {
   background: var(--accent-2-soft);
   color: var(--accent-2);
   white-space: nowrap;
+}
+
+.cert-verify {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid light-dark(rgba(4, 120, 87, 0.28), rgba(52, 211, 153, 0.35));
+  background: var(--accent-soft);
+  color: var(--accent);
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.cert-verify:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+@media (max-width: 520px) {
+  .cert-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .cert-actions {
+    justify-content: flex-start;
+  }
 }
 
 /* ==========================================================================

@@ -426,10 +426,21 @@
       (c) => `
     <li class="cert-item">
       <div>
-        <div class="cert-name">${escapeHtml(c.title)}</div>
+        ${
+          c.url
+            ? `<a class="cert-name cert-link" href="${escapeHtml(c.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(c.title)}</a>`
+            : `<div class="cert-name">${escapeHtml(c.title)}</div>`
+        }
         <div class="cert-issuer">${escapeHtml(c.issuer)}</div>
       </div>
-      <span class="cert-tag">${escapeHtml(c.tag)}</span>
+      <div class="cert-actions">
+        <span class="cert-tag">${escapeHtml(c.tag)}</span>
+        ${
+          c.url
+            ? `<a class="cert-verify" href="${escapeHtml(c.url)}" target="_blank" rel="noopener noreferrer" aria-label="Verify ${escapeHtml(c.title)} credential">Verify &nearr;</a>`
+            : ""
+        }
+      </div>
     </li>`
     )
     .join("");

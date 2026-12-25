@@ -398,16 +398,19 @@ answer = generate_grounded(
       title: "Claude Certified Developer – Foundations",
       issuer: "Anthropic",
       tag: "Agents & APIs",
+      url: "https://www.credly.com/badges/e8f5bc6d-6022-42c1-8389-2c9c0239b978/linked_in_profile",
     },
     {
       title: "Claude Code in Action",
       issuer: "Anthropic",
       tag: "AI Engineering",
+      url: "https://verify.skilljar.com/c/cfrssh7qqbsq",
     },
     {
       title: "Generative AI Fundamentals Accreditation",
       issuer: "Databricks",
       tag: "Gen AI & LLMs",
+      url: "https://credentials.databricks.com/e459f229-83b9-4fe3-a857-c37a15136770#acc.AVqiU8WX",
     },
   ],
 
