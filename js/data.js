@@ -278,12 +278,12 @@ answer = generate_grounded(
       impact: [
         { metric: "35–45%", label: "Lower perceived latency via SSE" },
         { metric: "~30%", label: "Fewer repeated LLM calls" },
-        { metric: "40+", label: "Travel destinations grounded" },
+        { metric: "Multiple", label: "Travel destinations grounded" },
       ],
       bullets: [
         "Developed and containerized (Docker) a multi-agent Generative AI SaaS platform using FastAPI, MongoDB, and Redis with user-scoped data isolation, authentication, and session management across multiple domain-specific agents.",
         "Designed and implemented autonomous LLM agents using Google ADK and Gemini, enabling multi-step reasoning, tool calling, function execution, and scalable agent orchestration for domain-specific workflows.",
-        "Built the Travel Agent end-to-end with AI-generated itineraries across 40+ destinations, Google Maps grounding, Redis caching, persistent chat history, and session continuity; enhanced the Job Search Agent (profile-based recommendations, saved jobs) and Finance Agent (portfolio tracking and AI-driven insights).",
+        "Built the Travel Agent end-to-end with AI-generated itineraries across multiple destinations, Google Maps grounding, Redis caching, persistent chat history, and session continuity; enhanced the Job Search Agent (profile-based recommendations, saved jobs) and Finance Agent (portfolio tracking and AI-driven insights).",
         "Engineered low-latency streaming APIs using Server-Sent Events (SSE), reducing perceived response latency by approximately 35–45% and enabling real-time token streaming.",
         "Optimized LLM inference costs with Redis-based response caching, TTL invalidation, prompt tuning, and fallback strategies, cutting repeated API calls by approximately 30% without sacrificing response quality.",
       ],

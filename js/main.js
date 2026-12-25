@@ -621,6 +621,7 @@
     { label: "Go to Projects", meta: "Section", run: () => navigateTo("#projects") },
     { label: "Go to Experience", meta: "Section", run: () => navigateTo("#experience") },
     { label: "Go to Architecture & Stack", meta: "Section", run: () => navigateTo("#skills") },
+    { label: "Go to Education & Certifications", meta: "Section", run: () => navigateTo("#education") },
     { label: "Go to Contact", meta: "Section", run: () => navigateTo("#contact") },
     ...DATA.projects.map((p) => ({
       label: `Project: ${p.title}`,
